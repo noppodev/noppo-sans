@@ -1,0 +1,26 @@
+/* Noppo Sans JP — variable font (Plus Jakarta Sans + Noto Sans JP based, UD)
+   Licensed under the SIL Open Font License 1.1. See OFL.txt. */
+
+@font-face {
+  font-family: "Noppo Sans JP";
+  src: url("NoppoSansJP-Variable.woff2") format("woff2-variations");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Noppo Sans";
+  src: url("NoppoSans-Variable.woff2") format("woff2-variations");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Noppo Sans";
+  src: url("NoppoSans-Italic-Variable.woff2") format("woff2-variations");
+  font-weight: 200 800;
+  font-style: italic;
+  font-display: swap;
+}
